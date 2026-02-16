@@ -153,3 +153,83 @@ This project is for educational purposes.
 ## API Attribution
 
 Stock data provided by [Finnhub](https://finnhub.io/)
+
+---
+
+## PRD Agent Setup
+
+This project's PRD was generated using a PRD agent with GitHub Copilot. To use the PRD agent yourself, you'll need to set up the following MCP servers:
+
+### Required MCP Servers
+
+- **Sequential Thinking** - [GitHub Repo](https://github.com/modelcontextprotocol/servers/tree/main/src/sequentialthinking)
+- **Brave Search** - [GitHub Repo](https://github.com/modelcontextprotocol/servers/tree/main/src/brave-search)
+- **Tavily** - [GitHub Repo](https://github.com/tavily-ai/tavily-mcp)
+- **File System** - [GitHub Repo](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)
+- **Fetch** (optional but recommended)
+
+For full instructions on setting up and using the PRD agent, see [prd-agent-raw.md](prd-agent-raw.md).
+
+---
+
+## Original PRD Prompt
+
+The PRD for this application was generated from the following prompt:
+
+> I would like to build a stock trading application where you can manage your stocks, see their graphs and see market trends.
+> There should be a home page where you can see your top profit stocks, and also your top losing stocks.
+> Once you click add stock, it's like you are buying a stock.
+> Once you remove the stock, it is like you are selling the stock.
+> In the home page i would also like to have top trending stocks in the market, divided by sectors (finance, tech, pharm...)
+> there should also be - my profile page which should show all of my stocks, their live graphs, i can click them and investigate them and see how they are doing over time. and i want to also have there an option to by more of a stock or sell stocks.
+> a my profile page should also exist. there you can edit your profile picture, name, title
+> The app should be based on React.
+> Make a dummy authentication page for now.
+> no persistant storage nor databases.
+> Everything should be lightweight.
+
+After generating the PRD, the `prd-to-plan.prompt.md` was used to convert it into an actionable development plan.
+
+---
+
+## Activity Log (Before Ralph)
+
+This is the initial state of the `activity.md` file before any automated development with Ralph:
+
+```markdown
+# Activity Log
+
+## Current Status
+**Last Updated:** Not Started
+**Tasks Completed:** 0/X
+**Current Task:** None
+
+---
+
+## Session Log
+
+<!--
+After completing each task, add an entry below in this format:
+
+### YYYY-MM-DD HH:MM
+**Completed:**
+- [task description from plan.md]
+
+**Changes Made:**
+- [files created/modified]
+
+**Status:**
+- [what works now]
+
+**Next:**
+- [next task to work on]
+
+**Blockers:**
+- [any issues encountered, or "None"]
+
+---
+-->
+
+### [Awaiting first session]
+No work completed yet.
+```
