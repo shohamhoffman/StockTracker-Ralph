@@ -172,6 +172,31 @@ For full instructions on setting up and using the PRD agent, see [prd-agent-raw.
 
 ---
 
+## How I Used Ralph Wiggum?
+
+1. **Created the PRD Agent** - Set up the PRD agent with the required MCP servers (Sequential Thinking, Brave Search, Tavily, File System) as described above.
+
+2. **Generated the PRD** - Used the PRD agent to generate `PRD.md` from my original prompt (see below).
+
+3. **Created the plan converter** - Created `prd-to-plan.prompt.md` to convert the PRD into an actionable development plan (`plan.md`).
+
+4. **Set up the activity tracker** - Created `activity.md` to track progress throughout the development process.
+
+5. **Created the Ralph prompt** - Created `ralph-prompt.md` with instructions for Ralph Wiggum to follow the plan and update the activity log.
+
+6. **Made Ralph executable** - Ran the following command:
+   ```bash
+   chmod +x ralph.sh
+   ```
+
+7. **Ran Ralph** - Executed Ralph with a maximum iteration count:
+   ```bash
+   ./ralph.sh 20
+   ```
+   (where `20` is the maximum number of iterations Ralph will run)
+
+---
+
 ## Original PRD Prompt
 
 The PRD for this application was generated from the following prompt:
